@@ -36,6 +36,7 @@
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[hwp-patch](https://github.com/ttukttakttukttak/hwp-patch)** | `Python` `Win32` | 한글(HWP) 2022/2024 PDF 사진 고화질 유지 + HWP→HWPX 강제 저장 해제 통합 패치 |
+| **[kavita-custom](https://github.com/ttukttakttukttak/kavita-custom)** | `C#` `CSS` `Docker` | Kavita `v0.9.2` 비대표 회차 커버 생성 생략 패치 · 리스트 뷰 커스텀 Docker 빌드 |
 | **[ytm-wireguard-patches](https://github.com/ttukttakttukttak/ytm-wireguard-patches)** | `Kotlin` `Go` `Morphe` | YouTube Music 내장 유저스페이스 WireGuard 프록시(`VpnService` 미사용) & 백그라운드 재생 유지 패치 |
 | **[instagram-reels2x-patches](https://github.com/ttukttakttukttak/instagram-reels2x-patches)** | `Kotlin` `Java` `Morphe` | Instagram 릴스 2배속 고정 커스텀 Morphe/Piko 패치 |
 
