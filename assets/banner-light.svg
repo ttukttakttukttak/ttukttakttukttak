@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F0F5FA"/>
+    </linearGradient>
+    <radialGradient id="glowRightLight" cx="84%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.11"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIconLight" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hammerHeadLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="55%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="handleLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="dotsLight" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#94A3B8" opacity="0.24"/>
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect x="1" y="1" width="1198" height="298" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <!-- Base Background -->
+    <rect width="1200" height="300" fill="url(#bgLight)"/>
+    <rect width="1200" height="300" fill="url(#dotsLight)"/>
+    <rect width="1200" height="300" fill="url(#glowRightLight)"/>
+
+    <!-- Subtle decorative circuit lines on right -->
+    <g fill="none" stroke="#CBD5E1" stroke-width="1.5" opacity="0.85">
+      <path d="M 960 0 L 960 58 L 1014 112 L 1200 112"/>
+      <path d="M 1030 0 L 1030 34 L 1074 78 L 1200 78"/>
+      <circle cx="960" cy="58" r="3.5" fill="#059669" stroke="none" opacity="0.75"/>
+      <circle cx="1074" cy="78" r="3" fill="#0284C7" stroke="none" opacity="0.7"/>
+    </g>
+
+    <!-- Left Emblem Badge (matching avatar_1_minimal_hammer) -->
+    <circle cx="148" cy="150" r="110" fill="url(#glowIconLight)"/>
+    <rect x="74" y="76" width="148" height="148" rx="34" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+    <g transform="translate(144, 152) rotate(-35)">
+      <!-- Handle -->
+      <rect x="-8.5" y="-12" width="17" height="66" rx="8" fill="url(#handleLight)"/>
+      <rect x="-8.5" y="28" width="17" height="16" rx="3" fill="#0F172A"/>
+      <line x1="-4.5" y1="33" x2="4.5" y2="33" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-4.5" y1="39" x2="4.5" y2="39" stroke="#34D399" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <!-- Collar -->
+      <rect x="-11" y="-16" width="22" height="8" rx="3" fill="#0F172A"/>
+      <!-- Head -->
+      <path d="M -32 -44 Q -32 -50 -25 -50 L 24 -50 Q 30 -50 34 -44 L 38 -36 Q 40 -31 36 -27 L 30 -20 Q 27 -16 21 -16 L -25 -16 Q -32 -16 -32 -22 Z" fill="url(#hammerHeadLight)"/>
+      <!-- Striking face -->
+      <rect x="-38" y="-46" width="10" height="24" rx="3.5" fill="#6EE7B7"/>
+      <circle cx="0" cy="-33" r="4.5" fill="#FFFFFF"/>
+      <circle cx="0" cy="-33" r="2" fill="#059669"/>
+    </g>
+    <!-- 4-point sparks -->
+    <path d="M 188 100 Q 190 112 200 114 Q 190 116 188 128 Q 186 116 176 114 Q 186 112 188 100 Z" fill="#D97706"/>
+    <path d="M 205 129 Q 206 135 211 136 Q 206 137 205 143 Q 204 137 199 136 Q 204 135 205 129 Z" fill="#0284C7"/>
+
+    <!-- Text Content -->
+    <text x="272" y="122"
+          fill="#1F2328"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif"
+          font-size="52"
+          font-weight="800"
+          letter-spacing="-1.2">ttukttakttukttak</text>
+
+    <text x="274" y="162"
+          fill="#57606A"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif"
+          font-size="19"
+          font-weight="500">불편한 건 직접 가볍게 뚝딱  ·  Lightweight Self-Hosted Tools, Patches &amp; Firmware</text>
+
+    <!-- Bottom Keyword Pills -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', 'Noto Sans KR', sans-serif"
+       font-size="14"
+       font-weight="600"
+       text-anchor="middle">
+      <!-- Pill 1 -->
+      <rect x="274" y="190" width="144" height="34" rx="17" fill="#ECFDF5" stroke="#059669" stroke-opacity="0.4" stroke-width="1.2"/>
+      <text x="346" y="212" fill="#047857">Zero-Bloat Go</text>
+
+      <!-- Pill 2 -->
+      <rect x="430" y="190" width="132" height="34" rx="17" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.38" stroke-width="1.2"/>
+      <text x="496" y="212" fill="#0369A1">Self-Hosting</text>
+
+      <!-- Pill 3 -->
+      <rect x="574" y="190" width="152" height="34" rx="17" fill="#F1F5F9" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="650" y="212" fill="#334155">System Patches</text>
+
+      <!-- Pill 4 -->
+      <rect x="738" y="190" width="146" height="34" rx="17" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.42" stroke-width="1.2"/>
+      <text x="811" y="212" fill="#B45309">ESP8266 OTA</text>
+    </g>
+
+    <!-- Bottom accent bar -->
+    <rect x="0" y="294" width="1200" height="6" fill="url(#hammerHeadLight)" opacity="0.85"/>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="none" stroke="#D0D7DE" stroke-width="1.8"/>
+</svg>
