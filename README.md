@@ -31,12 +31,13 @@
 | **[L2TPGuard](https://github.com/ttukttakttukttak/L2TPGuard)** | `Go` `WebView2` `Win32` | WireGuard `AllowedIPs` 스타일 Windows 네이티브 L2TP/IPsec 분할 터널링 클라이언트 |
 | **[smalltv-ultra-kr-desk](https://github.com/ttukttakttukttak/smalltv-ultra-kr-desk)** | `C++` `ESP8266` `OTA` | SmallTV-Ultra 한국어 시계 · 기상청 날씨 · NAS 실시간 모니터 Wi-Fi OTA 펌웨어 |
 
-#### Patches
+#### Patches & Custom Builds
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[hwp-patch](https://github.com/ttukttakttukttak/hwp-patch)** | `Python` `Win32` | 한글(HWP) 2022/2024 PDF 사진 고화질 유지 + HWP→HWPX 강제 저장 해제 통합 패치 |
 | **[kavita-custom](https://github.com/ttukttakttukttak/kavita-custom)** | `C#` `CSS` `Docker` | Kavita `v0.9.2` 비대표 회차 커버 생성 생략 패치 · 리스트 뷰 커스텀 Docker 빌드 |
+| **[mihon-dual](https://github.com/ttukttakttukttak/mihon-dual)** | `Kotlin` `Android` | Mihon 안드로이드 리더 페이지 뷰어 양면(듀얼 페이지) 보기 기능 추가 커스텀 포크 |
 | **[ytm-wireguard-patches](https://github.com/ttukttakttukttak/ytm-wireguard-patches)** | `Kotlin` `Go` `Morphe` | YouTube Music 내장 유저스페이스 WireGuard 프록시(`VpnService` 미사용) & 백그라운드 재생 유지 패치 |
 | **[instagram-reels2x-patches](https://github.com/ttukttakttukttak/instagram-reels2x-patches)** | `Kotlin` `Java` `Morphe` | Instagram 릴스 2배속 고정 커스텀 Morphe/Piko 패치 |
 
